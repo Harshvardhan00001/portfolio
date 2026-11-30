@@ -1,22 +1,27 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
+export const viewport: Viewport = {
+  themeColor: '#fdfbf7',
+  colorScheme: 'light',
+  width: 'device-width',
+  initialScale: 1,
+};
+
 export const metadata: Metadata = {
-  title: "Harshvardhan Singh Negi | Software Developer & Cybersecurity Portfolio",
-  description: "Personal Portfolio of Harshvardhan Singh Negi, B.Tech CSE student at Lloyd Institute of Engineering & Technology. Software Developer Intern at NexusCzar & former Cybersecurity Intern at IBM-PBEL.",
+  title: "Harshvardhan — Software Developer & Security Analyst",
+  description: "Full-stack software developer and cybersecurity analyst building secure web apps, real-time AI tools, and applied security solutions.",
   keywords: [
     "Harshvardhan Singh Negi",
     "Harshvardhan Portfolio",
-    "Software Developer Intern",
-    "Cybersecurity Intern",
+    "Software Developer",
+    "Cybersecurity Analyst",
     "Full-Stack Developer",
-    "Lloyd Institute of Engineering & Technology",
-    "NexusCzar",
-    "IBM-PBEL",
     "React",
     "TypeScript",
     "Node.js",
-    "AttendEase"
+    "AttendEase",
+    "SecureSphere"
   ],
 };
 
@@ -31,7 +36,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Patrick+Hand&display=swap"
           rel="stylesheet"
         />
       </head>
