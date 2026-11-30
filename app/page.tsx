@@ -52,7 +52,7 @@ export default function HarshvardhanPortfolio() {
 
           {/* Resume CTA */}
           <a
-            href="#contact"
+            href="mailto:harshvardhan2672@gmail.com"
             className="btn-hand btn-hand-sm btn-hand-secondary nav-resume-btn"
           >
             resume ↗
@@ -109,7 +109,7 @@ export default function HarshvardhanPortfolio() {
                 </a>
               </li>
               <li className="nav-mobile-item" style={{ backgroundColor: 'var(--color-postit)' }}>
-                <a href="#contact" onClick={() => setMobileMenuOpen(false)} className="nav-mobile-link">
+                <a href="mailto:harshvardhan2672@gmail.com" onClick={() => setMobileMenuOpen(false)} className="nav-mobile-link">
                   resume ↗
                 </a>
               </li>
@@ -151,12 +151,12 @@ export default function HarshvardhanPortfolio() {
                     <path d="M2 5 Q 25 1 50 5 T 98 5" stroke="var(--color-accent)" strokeWidth="2.5" strokeLinecap="round" fill="none"></path>
                   </svg>
                 </span>{' '}
-                web apps, builds real-time AI tools that actually work, and{' '}
-                <span className="hero-blue-text">locks down the vulnerabilities</span>.
+                web apps in React &amp; Node.js, builds AI tools with Gemini API, and{' '}
+                <span className="hero-blue-text">locks down web vulnerabilities</span>.
               </p>
 
               <p className="hero-bio">
-                Most days I'm developing full-stack React &amp; TypeScript applications, optimizing REST APIs, or architecting bi-directional sync with Socket.io. Other days I dive into application security, finding and fixing SQLi/XSS vulnerabilities with Burp Suite. I care about <em>speed</em>, <em>clean code</em>, and software that stays secure under load.
+                B.Tech CSE (Cybersecurity) student at <strong>Lloyd Institute of Engineering &amp; Technology</strong> and Software Developer Intern at <strong>NexusCzar</strong>. I build full-stack web apps in React, Node.js/Express, and MongoDB, backed by hands-on security testing in DVWA with Burp Suite. Deployed client sites on Hostinger &amp; Vercel, shipped an Android app on Google Play, and hold the <strong>Cisco Ethical Hacker</strong> certification.
               </p>
 
               <div className="hero-ctas">
@@ -222,14 +222,16 @@ export default function HarshvardhanPortfolio() {
                 <path d="M2 9 Q 22 1 42 7 T 82 7 T 122 7 T 178 7" stroke="var(--color-accent)" strokeWidth="3" strokeLinecap="round" fill="none"></path>
               </svg>
               <p className="section-subtitle">
-                A few software projects and security systems I've built that I'm proud of.
+                Key production apps, real-time architectures, and security tooling built and deployed.
               </p>
             </div>
             <a
-              href="#contact"
+              href="https://github.com/Harshvardhan00001"
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-hand btn-hand-sm btn-hand-secondary"
             >
-              all projects ↗
+              all on github ↗
             </a>
           </div>
 
@@ -241,75 +243,81 @@ export default function HarshvardhanPortfolio() {
                 <div>
                   <div className="project-top">
                     <h3 className="project-name">AttendEase</h3>
-                    <span className="project-year">2026</span>
+                    <span className="project-year">June 2026</span>
                   </div>
                   <p className="project-desc">
-                    Real-time biometric attendance and smart campus tracking. Built with Face-api.js neural facial recognition, Socket.io bi-directional sync, router IP geofencing, and Google Gemini API anomaly analysis.
-                  </p>
-                </div>
-                <div>
-                  <div className="tag-cloud">
-                    <span className="tag-pill tag-pill-yellow">React</span>
-                    <span className="tag-pill tag-pill-muted">Socket.io</span>
-                    <span className="tag-pill tag-pill-muted">Face-api.js</span>
-                    <span className="tag-pill tag-pill-muted">Gemini API</span>
-                  </div>
-                  <a href="#contact" className="project-link">
-                    view case study →
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            {/* Project 2: SecureSphere */}
-            <article style={{ transform: 'rotate(1.5deg)' }}>
-              <div className="project-card hand-border-lg hard-shadow-lg wobbly-2">
-                <div className="pin-tack"></div>
-                <div>
-                  <div className="project-top">
-                    <h3 className="project-name">SecureSphere AppSec</h3>
-                    <span className="project-year">2026</span>
-                  </div>
-                  <p className="project-desc">
-                    Vulnerability assessment and automated penetration testing lab. Hands-on verification against OWASP Top 10 flaws, DVWA exploit chains, SQLi/XSS payload sanitization, and Burp Suite traffic proxying.
-                  </p>
-                </div>
-                <div>
-                  <div className="tag-cloud">
-                    <span className="tag-pill tag-pill-yellow">Cybersecurity</span>
-                    <span className="tag-pill tag-pill-muted">Burp Suite</span>
-                    <span className="tag-pill tag-pill-muted">OWASP</span>
-                    <span className="tag-pill tag-pill-muted">Python</span>
-                  </div>
-                  <a href="#contact" className="project-link">
-                    inspect security lab →
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            {/* Project 3: Sentinel Test Suite */}
-            <article style={{ transform: 'rotate(-1.2deg)' }}>
-              <div className="project-card hand-border-lg hard-shadow-lg wobbly-3">
-                <div className="pin-tack"></div>
-                <div>
-                  <div className="project-top">
-                    <h3 className="project-name">Sentinel Test Suite</h3>
-                    <span className="project-year">2026</span>
-                  </div>
-                  <p className="project-desc">
-                    End-to-end regression testing and functional test harness designed at NexusCzar. Validates high-throughput REST APIs, catches race conditions, and prevents production regressions in deployment pipelines.
+                    Biometric attendance and smart campus security. Features Face-api.js neural facial login, classroom Wi-Fi router IP geofencing to prevent location spoofing, real-time Socket.io attendance dashboard sync, and college domain validation guards.
                   </p>
                 </div>
                 <div>
                   <div className="tag-cloud">
                     <span className="tag-pill tag-pill-yellow">TypeScript</span>
-                    <span className="tag-pill tag-pill-muted">Node.js</span>
-                    <span className="tag-pill tag-pill-muted">Sentinel</span>
-                    <span className="tag-pill tag-pill-muted">CI/CD</span>
+                    <span className="tag-pill tag-pill-yellow">React</span>
+                    <span className="tag-pill tag-pill-muted">MongoDB</span>
+                    <span className="tag-pill tag-pill-muted">Express</span>
+                    <span className="tag-pill tag-pill-muted">Socket.io</span>
+                    <span className="tag-pill tag-pill-muted">Face-api.js</span>
                   </div>
-                  <a href="#contact" className="project-link">
-                    view test architecture →
+                  <a href="https://github.com/Harshvardhan00001" target="_blank" rel="noopener noreferrer" className="project-link">
+                    view on github →
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            {/* Project 2: GenAI Resume Analyzer */}
+            <article style={{ transform: 'rotate(1.5deg)' }}>
+              <div className="project-card hand-border-lg hard-shadow-lg wobbly-2">
+                <div className="pin-tack"></div>
+                <div>
+                  <div className="project-top">
+                    <h3 className="project-name">GenAI Resume Analyzer</h3>
+                    <span className="project-year">March 2026</span>
+                  </div>
+                  <p className="project-desc">
+                    Integrated the Google Gemini API to semantically compare resumes against job descriptions, calculating real-time ATS compatibility scores and missing keywords. Features isolated JWT HTTP-only cookie sessions and a SWOT-style actionable resume optimization engine.
+                  </p>
+                </div>
+                <div>
+                  <div className="tag-cloud">
+                    <span className="tag-pill tag-pill-yellow">React.js</span>
+                    <span className="tag-pill tag-pill-yellow">Express.js</span>
+                    <span className="tag-pill tag-pill-muted">MongoDB</span>
+                    <span className="tag-pill tag-pill-muted">Gemini API</span>
+                    <span className="tag-pill tag-pill-muted">JWT Auth</span>
+                    <span className="tag-pill tag-pill-muted">Tailwind CSS</span>
+                  </div>
+                  <a href="https://github.com/Harshvardhan00001" target="_blank" rel="noopener noreferrer" className="project-link">
+                    view on github →
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            {/* Project 3: Website Checker & Sentinel Suite */}
+            <article style={{ transform: 'rotate(-1.2deg)' }}>
+              <div className="project-card hand-border-lg hard-shadow-lg wobbly-3">
+                <div className="pin-tack"></div>
+                <div>
+                  <div className="project-top">
+                    <h3 className="project-name">Website Checker &amp; Sentinel</h3>
+                    <span className="project-year">2026</span>
+                  </div>
+                  <p className="project-desc">
+                    Independently built a Website Checker app that periodically monitors site availability and triggers instant automated email alerts upon downtime. Paired with functional test automation on the Sentinel platform to prevent API regressions in client production environments.
+                  </p>
+                </div>
+                <div>
+                  <div className="tag-cloud">
+                    <span className="tag-pill tag-pill-yellow">Node.js</span>
+                    <span className="tag-pill tag-pill-yellow">Express</span>
+                    <span className="tag-pill tag-pill-muted">REST APIs</span>
+                    <span className="tag-pill tag-pill-muted">Sentinel</span>
+                    <span className="tag-pill tag-pill-muted">Hostinger</span>
+                    <span className="tag-pill tag-pill-muted">Vercel</span>
+                  </div>
+                  <a href="https://github.com/Harshvardhan00001" target="_blank" rel="noopener noreferrer" className="project-link">
+                    inspect architecture →
                   </a>
                 </div>
               </div>
@@ -327,7 +335,7 @@ export default function HarshvardhanPortfolio() {
               <path d="M2 9 Q 22 1 42 7 T 82 7 T 122 7 T 178 7" stroke="var(--color-accent)" strokeWidth="3" strokeLinecap="round" fill="none"></path>
             </svg>
             <p className="section-subtitle">
-              A few ways I can help — pick whichever sounds like your problem.
+              Core technical capabilities honed across industry internships, client projects, and security labs.
             </p>
           </div>
 
@@ -343,9 +351,9 @@ export default function HarshvardhanPortfolio() {
                     <line x1="12" y1="17" x2="12" y2="21"></line>
                   </svg>
                 </div>
-                <h3 className="service-title">Full-stack web apps</h3>
+                <h3 className="service-title">Full-Stack Web Apps</h3>
                 <p className="service-desc">
-                  End-to-end web products, from responsive React &amp; TypeScript frontends to robust Node.js backend databases. Clean code, reactive user interfaces, and dependable architecture.
+                  Building responsive, professional client web applications with React, Node.js/Express, and MongoDB. Proven track record taking products from initial design to live production on Hostinger and Vercel.
                 </p>
               </div>
             </article>
@@ -359,9 +367,9 @@ export default function HarshvardhanPortfolio() {
                     <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
                   </svg>
                 </div>
-                <h3 className="service-title">AppSec &amp; Pen-Testing</h3>
+                <h3 className="service-title">Web Security &amp; AppSec</h3>
                 <p className="service-desc">
-                  DVWA exploitation, Burp Suite HTTP/HTTPS packet manipulation, SQL Injection, and XSS assessments. Finding and remediating security holes before bad actors do.
+                  Hands-on vulnerability testing in controlled DVWA labs, SQL Injection (SQLi) &amp; Cross-Site Scripting (XSS) assessments, and HTTP/HTTPS traffic manipulation with Burp Suite. Cisco Certified Ethical Hacker.
                 </p>
               </div>
             </article>
@@ -375,9 +383,9 @@ export default function HarshvardhanPortfolio() {
                     <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
                   </svg>
                 </div>
-                <h3 className="service-title">Real-Time &amp; AI Systems</h3>
+                <h3 className="service-title">GenAI &amp; Smart Tools</h3>
                 <p className="service-desc">
-                  Socket.io bi-directional streaming, Face-api.js biometric auth, and Google Gemini API integration. Production-ready real-time systems that stay fast and responsive.
+                  Integrating Google Gemini API for semantic document intelligence and ATS evaluation. Developing Brand-Wyse for automated social media content creation and post scheduling.
                 </p>
               </div>
             </article>
@@ -388,14 +396,13 @@ export default function HarshvardhanPortfolio() {
                 <div className="tape-strip"></div>
                 <div className="service-icon-box">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                    <circle cx="12" cy="12" r="10"></circle>
-                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
-                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                    <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                    <line x1="12" y1="18" x2="12.01" y2="18"></line>
                   </svg>
                 </div>
-                <h3 className="service-title">Code Review &amp; Auditing</h3>
+                <h3 className="service-title">Android App Development</h3>
                 <p className="service-desc">
-                  Architecture audits, security threat modeling, or pair sessions when your codebase is stuck. A focused code walkthrough beats a week of guesswork.
+                  End-to-end mobile development with verified app publishing on the Google Play Store. Skilled in responsive mobile layouts, local storage, and reliable device performance.
                 </p>
               </div>
             </article>
@@ -410,9 +417,9 @@ export default function HarshvardhanPortfolio() {
                     <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
                   </svg>
                 </div>
-                <h3 className="service-title">API Design &amp; Testing</h3>
+                <h3 className="service-title">API Testing &amp; Monitoring</h3>
                 <p className="service-desc">
-                  Type-safe REST API endpoints, automated regression test harnesses on Sentinel, database query indexing, and latency reduction.
+                  Building automated uptime checkers with email alerting and executing rigorous functional testing on the Sentinel platform to diagnose bottlenecks, catch race conditions, and optimize REST APIs.
                 </p>
               </div>
             </article>
@@ -426,9 +433,9 @@ export default function HarshvardhanPortfolio() {
                     <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
                   </svg>
                 </div>
-                <h3 className="service-title">Speed &amp; Performance</h3>
+                <h3 className="service-title">Real-Time Dashboards</h3>
                 <p className="service-desc">
-                  Tracking down bottlenecks, eliminating unwanted re-renders in React, cutting JavaScript payload weights, and profiling until the metrics improve.
+                  Live bi-directional synchronization with Socket.io, biometric authentication with Face-api.js, and IP network geofencing for verified access control.
                 </p>
               </div>
             </article>
@@ -440,7 +447,7 @@ export default function HarshvardhanPortfolio() {
             ============================================================ */}
         <section id="about" className="container-hand section-spacing">
           <div className="section-header">
-            <h2 className="section-title">About</h2>
+            <h2 className="section-title">About Me</h2>
             <svg className="section-underline" width="180" height="14" viewBox="0 0 180 14" fill="none" aria-hidden="true">
               <path d="M2 9 Q 22 1 42 7 T 82 7 T 122 7 T 178 7" stroke="var(--color-accent)" strokeWidth="3" strokeLinecap="round" fill="none"></path>
             </svg>
@@ -451,47 +458,37 @@ export default function HarshvardhanPortfolio() {
             <div className="about-bio-card hand-border-lg hard-shadow-lg wobbly-2">
               <p className="about-text">
                 <span className="about-dropcap">H</span>
-                ey! I'm Harshvardhan Singh Negi — a full-stack software engineer and cybersecurity enthusiast pursuing B.Tech in Computer Science &amp; Engineering at Lloyd Institute of Engineering &amp; Technology.
+                ey! I'm <strong>Harshvardhan Singh Negi</strong> — a B.Tech Computer Science &amp; Engineering (Cybersecurity) student at <strong>Lloyd Institute of Engineering &amp; Technology</strong> (2023–2027) and a Software Developer Intern.
               </p>
               <p className="about-text">
-                I like building systems end-to-end: architecting intuitive frontend interfaces with React, wiring up real-time WebSockets with Socket.io, and securing backends against real-world attack vectors using Burp Suite and OWASP guidelines.
+                I build full-stack web applications in <strong>React, Node.js/Express, and MongoDB</strong>, backed by hands-on web security testing (SQL injection, XSS, and Burp Suite traffic analysis). I enjoy solving real problems: from building automated website availability checkers and AI resume analyzers to architecting real-time biometric attendance systems with router IP geofencing.
               </p>
-              <p className="about-text" style={{ marginBottom: 0 }}>
-                Currently, I'm working as a Software Developer Intern at <strong>NexusCzar</strong>, where I develop full-stack features and conduct comprehensive functional testing with Sentinel. Previously, I gained hands-on experience in vulnerability assessment during my Cybersecurity Internship at <strong>IBM-PBEL</strong>.
+              <p className="about-text">
+                At <strong>NexusCzar</strong>, I've designed and deployed responsive client websites to production on Hostinger and Vercel, shipped an Android app to the Google Play Store, and executed functional testing on the Sentinel test platform.
               </p>
+
+              {/* Certifications Banner inside About */}
+              <div style={{ marginTop: '1.75rem', paddingTop: '1.25rem', borderTop: '2px dashed var(--color-line-soft)' }}>
+                <h4 style={{ fontFamily: 'var(--font-hand)', fontSize: '1.3rem', fontWeight: 700, color: 'var(--color-accent)', marginBottom: '0.75rem' }}>
+                  Industry Certifications:
+                </h4>
+                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.4rem', fontSize: '1.1rem' }}>
+                  <li>🏅 <strong>Ethical Hacker</strong> — Cisco Networking Academy (April 2026)</li>
+                  <li>🛡️ <strong>Cybersecurity Essentials</strong> — Cisco Networking Academy (Sept 2025)</li>
+                  <li>💻 <strong>Cyber Security Virtual Internship</strong> — IBM (Sept 2025)</li>
+                </ul>
+              </div>
             </div>
 
             {/* Skills Card */}
             <div className="about-skills-card hand-border-lg hard-shadow-lg wobbly">
               <div className="pin-tack"></div>
-              <h3 className="skills-section-title">Things I work with</h3>
+              <h3 className="skills-section-title">Technical Skills</h3>
 
               <div className="skills-group">
-                <h4 className="skills-group-title" style={{ color: 'var(--color-accent)' }}>Frontend &amp; Languages</h4>
+                <h4 className="skills-group-title" style={{ color: 'var(--color-accent)' }}>Languages</h4>
                 <div className="tag-cloud">
-                  {['TypeScript', 'JavaScript', 'React', 'Next.js', 'HTML5/CSS3', 'Tailwind'].map((tech) => (
-                    <span key={tech} className="tag-pill tag-pill-muted">
-                      {tech}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              <div className="skills-group">
-                <h4 className="skills-group-title" style={{ color: 'var(--color-blue)' }}>Backend &amp; Real-Time</h4>
-                <div className="tag-cloud">
-                  {['Node.js', 'Express', 'Socket.io', 'RESTful APIs', 'Python'].map((tech) => (
-                    <span key={tech} className="tag-pill tag-pill-muted">
-                      {tech}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              <div className="skills-group">
-                <h4 className="skills-group-title" style={{ color: 'var(--color-accent-ink)' }}>Security &amp; Testing</h4>
-                <div className="tag-cloud">
-                  {['Burp Suite', 'OWASP Top 10', 'DVWA', 'Sentinel Test Harness', 'SQLi / XSS'].map((tech) => (
+                  {['C++', 'Python', 'JavaScript', 'TypeScript', 'SQL'].map((tech) => (
                     <span key={tech} className="tag-pill tag-pill-yellow">
                       {tech}
                     </span>
@@ -499,10 +496,43 @@ export default function HarshvardhanPortfolio() {
                 </div>
               </div>
 
+              <div className="skills-group">
+                <h4 className="skills-group-title" style={{ color: 'var(--color-blue)' }}>Frontend &amp; Backend</h4>
+                <div className="tag-cloud">
+                  {['React', 'Tailwind CSS', 'Node.js', 'Express.js', 'REST APIs', 'Microservices'].map((tech) => (
+                    <span key={tech} className="tag-pill tag-pill-muted">
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="skills-group">
+                <h4 className="skills-group-title" style={{ color: 'var(--color-accent-ink)' }}>Cybersecurity &amp; Tools</h4>
+                <div className="tag-cloud">
+                  {['Burp Suite', 'DVWA', 'SQLi / XSS Mitigation', 'Threat Analysis', 'SIEM Tools', 'Wireshark'].map((tech) => (
+                    <span key={tech} className="tag-pill tag-pill-yellow">
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="skills-group">
+                <h4 className="skills-group-title" style={{ opacity: 0.85 }}>Databases &amp; Cloud</h4>
+                <div className="tag-cloud">
+                  {['MongoDB', 'PostgreSQL', 'MySQL', 'Redis', 'AWS', 'Docker', 'Kubernetes', 'Linux', 'Git', 'Vercel', 'Hostinger'].map((tech) => (
+                    <span key={tech} className="tag-pill tag-pill-muted">
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
               <div className="skills-group" style={{ marginBottom: 0 }}>
-                <h4 className="skills-group-title" style={{ opacity: 0.8 }}>AI &amp; Developer Tools</h4>
+                <h4 className="skills-group-title" style={{ opacity: 0.75 }}>Core Concepts</h4>
                 <div className="tag-cloud" style={{ marginBottom: 0 }}>
-                  {['Google Gemini API', 'Face-api.js', 'Git', 'Linux / Bash', 'Postman'].map((tech) => (
+                  {['System Design', 'Computer Networks'].map((tech) => (
                     <span key={tech} className="tag-pill tag-pill-muted">
                       {tech}
                     </span>
@@ -523,7 +553,7 @@ export default function HarshvardhanPortfolio() {
               <path d="M2 9 Q 22 1 42 7 T 82 7 T 122 7 T 178 7" stroke="var(--color-accent)" strokeWidth="3" strokeLinecap="round" fill="none"></path>
             </svg>
             <p className="section-subtitle">
-              The teams, the roles, and what I actually shipped.
+              Industry internships, company contributions, and what I shipped.
             </p>
           </div>
 
@@ -531,8 +561,8 @@ export default function HarshvardhanPortfolio() {
             {/* Experience 1: NexusCzar */}
             <li className="timeline-item">
               <div className="timeline-date-col">
-                <div className="timeline-date">2026 – Present</div>
-                <div className="timeline-tag" style={{ color: 'var(--color-accent)', fontWeight: 700 }}>Current Role</div>
+                <div className="timeline-date">Aug 2026 – Nov 2026</div>
+                <div className="timeline-tag" style={{ color: 'var(--color-accent)', fontWeight: 700 }}>Greater Noida, U.P.</div>
               </div>
 
               <div className="timeline-content-col">
@@ -541,13 +571,16 @@ export default function HarshvardhanPortfolio() {
 
                 <div className="timeline-card hand-border-lg hard-shadow-lg wobbly">
                   <h3>
-                    NexusCzar <span style={{ opacity: 0.6, fontSize: '1.15rem', fontWeight: 400 }}>· Software Developer Intern</span>
+                    NexusCzar Private Limited <span style={{ opacity: 0.65, fontSize: '1.15rem', fontWeight: 400 }}>· Software Developer Intern</span>
                   </h3>
-                  <div className="timeline-subrole">Full-Stack Development &amp; Test Automation</div>
+                  <div className="timeline-subrole">Full-Stack Development, App Deployment &amp; Test Automation</div>
                   <ul className="timeline-bullets">
-                    <li>Developed full-stack features with React, TypeScript, and Node.js REST APIs.</li>
-                    <li>Conducted functional and regression testing on the Sentinel test harness, catching API edge cases.</li>
-                    <li>Optimized responsive UI components, improving page load speeds and user interaction latency.</li>
+                    <li>Designed and developed personalized, responsive portfolio websites for clients with a focus on professional presentation and UX.</li>
+                    <li>Independently built a <strong>Website Checker app</strong> that periodically monitors site availability and emails alerts when a site becomes unresponsive.</li>
+                    <li>Developed <strong>Brand-Wyse</strong>, an AI-powered platform that automates social media content creation and post publishing.</li>
+                    <li>Hosted and deployed client websites on <strong>Hostinger and Vercel</strong>, taking projects from local development to production.</li>
+                    <li>Developed an <strong>Android app</strong> and deployed it on the Google Play Store.</li>
+                    <li>Conducted functional testing of the <strong>Sentinel platform</strong> to identify bugs and improve reliability and performance.</li>
                   </ul>
                 </div>
               </div>
@@ -556,8 +589,8 @@ export default function HarshvardhanPortfolio() {
             {/* Experience 2: IBM-PBEL */}
             <li className="timeline-item">
               <div className="timeline-date-col">
-                <div className="timeline-date">2025</div>
-                <div className="timeline-tag">Completed</div>
+                <div className="timeline-date">Aug 2025 – Oct 2025</div>
+                <div className="timeline-tag">Virtual</div>
               </div>
 
               <div className="timeline-content-col">
@@ -566,13 +599,13 @@ export default function HarshvardhanPortfolio() {
 
                 <div className="timeline-card hand-border-lg hard-shadow-lg wobbly-2">
                   <h3>
-                    IBM-PBEL <span style={{ opacity: 0.6, fontSize: '1.15rem', fontWeight: 400 }}>· Cybersecurity Intern</span>
+                    IBM-PBEL <span style={{ opacity: 0.65, fontSize: '1.15rem', fontWeight: 400 }}>· Cybersecurity Intern</span>
                   </h3>
-                  <div className="timeline-subrole">Application Security &amp; Vulnerability Assessment</div>
+                  <div className="timeline-subrole">Web Application Security &amp; Vulnerability Assessment</div>
                   <ul className="timeline-bullets">
-                    <li>Hands-on vulnerability testing inside Damn Vulnerable Web Application (DVWA).</li>
-                    <li>Assessed SQL Injection (SQLi) &amp; Cross-Site Scripting (XSS) attack vectors and implemented sanitization defenses.</li>
-                    <li>Intercepted and analyzed HTTP/HTTPS request headers and parameters using Burp Suite proxy.</li>
+                    <li>Conducted web application security testing in a controlled <strong>DVWA lab</strong>, identifying and analyzing common vulnerabilities.</li>
+                    <li>Performed hands-on exploitation and assessment of <strong>SQL Injection (SQLi)</strong> and <strong>Cross-Site Scripting (XSS)</strong>, covering attack methods and defense mitigations.</li>
+                    <li>Used <strong>Burp Suite</strong> to intercept, inspect, and manipulate HTTP/HTTPS traffic for vulnerability discovery and validation.</li>
                   </ul>
                 </div>
               </div>
@@ -582,7 +615,7 @@ export default function HarshvardhanPortfolio() {
             <li className="timeline-item">
               <div className="timeline-date-col">
                 <div className="timeline-date">2023 – 2027</div>
-                <div className="timeline-tag">B.Tech CSE</div>
+                <div className="timeline-tag">Greater Noida, U.P.</div>
               </div>
 
               <div className="timeline-content-col">
@@ -590,12 +623,12 @@ export default function HarshvardhanPortfolio() {
 
                 <div className="timeline-card hand-border-lg hard-shadow-lg wobbly-3">
                   <h3>
-                    Lloyd Institute of Eng. &amp; Technology <span style={{ opacity: 0.6, fontSize: '1.15rem', fontWeight: 400 }}>· Student Lead</span>
+                    Lloyd Institute of Engineering &amp; Technology
                   </h3>
-                  <div className="timeline-subrole">Computer Science &amp; Engineering</div>
+                  <div className="timeline-subrole">Bachelor of Technology in Computer Science and Engineering (Cybersecurity)</div>
                   <ul className="timeline-bullets">
-                    <li>Project Lead on AttendEase, architecting real-time biometric and geofenced attendance systems.</li>
-                    <li>Active participant in coding hackathons and technical community mentorship.</li>
+                    <li>Core focus in System Design, Computer Networks, Operating Systems, Database Management, and Cryptography.</li>
+                    <li>Project Lead on AttendEase: engineered neural face-biometric auth, Wi-Fi IP verification, and Socket.io real-time attendance tracking.</li>
                   </ul>
                 </div>
               </div>
@@ -613,7 +646,7 @@ export default function HarshvardhanPortfolio() {
               <path d="M2 9 Q 22 1 42 7 T 82 7 T 122 7 T 178 7" stroke="var(--color-accent)" strokeWidth="3" strokeLinecap="round" fill="none"></path>
             </svg>
             <p className="section-subtitle">
-              Write-ups, security deep-dives, and occasional debugging stories.
+              Field notes on web security, AI integrations, and real-time architectures.
             </p>
           </div>
 
@@ -623,12 +656,12 @@ export default function HarshvardhanPortfolio() {
               <a href="#contact" style={{ display: 'block', textDecoration: 'none', height: '100%' }}>
                 <div className="note-card hand-border-lg hard-shadow-lg wobbly">
                   <div>
-                    <p className="note-date">Nov 2026</p>
+                    <p className="note-date">DVWA Security Lab</p>
                     <h3 className="note-title">
-                      Demystifying SQL Injection: From DVWA Lab to Production Defense
+                      Exploiting &amp; Mitigating SQLi and XSS in Controlled Labs
                     </h3>
                     <p className="note-excerpt">
-                      Why parameterized queries are not always enough if your ORM is configured loosely. Notes from attacking DVWA and hardening Node.js endpoints.
+                      Hands-on insights from inspecting HTTP/HTTPS traffic with Burp Suite, escaping user inputs, and implementing parameterized database defenses.
                     </p>
                   </div>
                   <span className="note-link">read note →</span>
@@ -641,12 +674,12 @@ export default function HarshvardhanPortfolio() {
               <a href="#contact" style={{ display: 'block', textDecoration: 'none', height: '100%' }}>
                 <div className="note-card hand-border-lg hard-shadow-lg wobbly-2">
                   <div>
-                    <p className="note-date">Oct 2026</p>
+                    <p className="note-date">Real-Time Systems</p>
                     <h3 className="note-title">
-                      Architecting Real-Time Biometrics with Socket.io &amp; Face-api.js
+                      Architecting AttendEase: Wi-Fi Geofencing and Face-api.js Biometrics
                     </h3>
                     <p className="note-excerpt">
-                      Running neural facial descriptor comparisons in the browser without turning the user's laptop fan into a jet engine.
+                      How we blocked location spoofing using router IP comparison and synchronized real-time attendance windows via Socket.io.
                     </p>
                   </div>
                   <span className="note-link" style={{ color: 'var(--color-blue)' }}>read note →</span>
@@ -659,12 +692,12 @@ export default function HarshvardhanPortfolio() {
               <a href="#contact" style={{ display: 'block', textDecoration: 'none', height: '100%' }}>
                 <div className="note-card hand-border-lg hard-shadow-lg wobbly-3">
                   <div>
-                    <p className="note-date">Sep 2026</p>
+                    <p className="note-date">GenAI Engineering</p>
                     <h3 className="note-title">
-                      Why Most REST APIs Fail Under Load (And How We Tested Ours on Sentinel)
+                      Real-Time ATS Scoring with the Google Gemini API &amp; Express
                     </h3>
                     <p className="note-excerpt">
-                      A story of connection pooling, unindexed foreign keys, and how automated functional regression testing saved our deployment.
+                      Semantic document comparison, pinpointing missing technical keywords, and generating SWOT-style career feedback with HTTP-only cookie sessions.
                     </p>
                   </div>
                   <span className="note-link">read note →</span>
@@ -684,7 +717,7 @@ export default function HarshvardhanPortfolio() {
               <path d="M2 9 Q 22 1 42 7 T 82 7 T 122 7 T 178 7" stroke="var(--color-accent)" strokeWidth="3" strokeLinecap="round" fill="none"></path>
             </svg>
             <p className="section-subtitle">
-              I'm always up for a chat about code, security, full-stack opportunities, or weird side projects. Drop a line:
+              Looking for a Software Developer or AppSec intern who ships clean, secure code? Let's connect:
             </p>
           </div>
 
@@ -732,7 +765,7 @@ export default function HarshvardhanPortfolio() {
                     required
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    placeholder="Tell me about your project, team, or opportunity..."
+                    placeholder="Tell me about your team, full-stack opening, or security challenge..."
                     className="form-textarea"
                   ></textarea>
                 </div>
@@ -766,39 +799,46 @@ export default function HarshvardhanPortfolio() {
                 <ul className="social-links-list">
                   <li className="social-link-item">
                     <a
-                      href="https://github.com/UxHarshit"
+                      href="mailto:harshvardhan2672@gmail.com"
+                      className="social-link"
+                    >
+                      <span>→</span> <span>email</span> <span style={{ opacity: 0.65, fontSize: '0.95rem', fontWeight: 400 }}>(harshvardhan2672@gmail.com)</span>
+                    </a>
+                  </li>
+                  <li className="social-link-item">
+                    <a
+                      href="https://github.com/Harshvardhan00001"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="social-link"
                     >
-                      <span>→</span> <span>github</span> <span style={{ opacity: 0.6, fontSize: '1rem', fontWeight: 400 }}>(@UxHarshit)</span>
+                      <span>→</span> <span>github</span> <span style={{ opacity: 0.65, fontSize: '0.95rem', fontWeight: 400 }}>(@Harshvardhan00001)</span>
                     </a>
                   </li>
                   <li className="social-link-item">
                     <a
-                      href="https://linkedin.com"
+                      href="https://linkedin.com/in/harshvardhan-singh-negi-628857280"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="social-link"
                     >
-                      <span>→</span> <span>linkedin</span>
+                      <span>→</span> <span>linkedin</span> <span style={{ opacity: 0.65, fontSize: '0.95rem', fontWeight: 400 }}>(harshvardhan-singh-negi)</span>
                     </a>
                   </li>
                   <li className="social-link-item">
                     <a
-                      href="mailto:harshvardhan@example.com"
+                      href="https://leetcode.com/u/Harshvardhan0001"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="social-link"
                     >
-                      <span>→</span> <span>direct email</span>
+                      <span>→</span> <span>leetcode</span> <span style={{ opacity: 0.65, fontSize: '0.95rem', fontWeight: 400 }}>(@Harshvardhan0001)</span>
                     </a>
                   </li>
                   <li className="social-link-item">
-                    <a
-                      href="#contact"
-                      className="social-link"
-                    >
-                      <span>→</span> <span>resume (pdf)</span>
-                    </a>
+                    <span className="social-link" style={{ cursor: 'default' }}>
+                      <span>→</span> <span>phone</span> <span style={{ opacity: 0.85, fontSize: '1.05rem', fontWeight: 700 }}>+91 73106-66093</span>
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -838,14 +878,14 @@ export default function HarshvardhanPortfolio() {
                 </span>
               </summary>
               <p className="faq-answer">
-                I'm a full-stack software developer and cybersecurity analyst based in Greater Noida / Delhi NCR. Currently studying B.Tech CSE at Lloyd Institute of Engineering &amp; Technology while building full-stack products at NexusCzar. I care about writing performant, maintainable software and making sure security is baked in from day zero.
+                I'm a B.Tech CSE (Cybersecurity) student at Lloyd Institute of Engineering &amp; Technology (2023–2027) and a Software Developer Intern at NexusCzar. I build full-stack web applications in React, Node.js/Express, and MongoDB, backed by web security testing in Burp Suite and DVWA. I also hold the Cisco Ethical Hacker certification.
               </p>
             </details>
 
             {/* FAQ 2 */}
             <details className="faq-item">
               <summary className="faq-summary">
-                <h3 className="faq-question">What kind of roles and projects are you open to?</h3>
+                <h3 className="faq-question">What kind of roles are you looking for?</h3>
                 <span className="faq-plus-badge">
                   <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
                     <line x1="9" y1="3" x2="9" y2="15"></line>
@@ -854,14 +894,14 @@ export default function HarshvardhanPortfolio() {
                 </span>
               </summary>
               <p className="faq-answer">
-                I'm actively interested in Full-Stack Developer roles (React, TypeScript, Node.js), AppSec / Cybersecurity Analyst roles, and Real-Time Systems engineering. Whether it's building customer-facing applications or securing high-throughput APIs, I'm ready to ship meaningful code.
+                I am actively seeking Software Developer Intern, Full-Stack Developer, and Cybersecurity / AppSec roles. I bring end-to-end delivery experience: developing intuitive React frontends, robust Node.js/Express backends, MongoDB databases, and hardening them against OWASP Top 10 vulnerabilities.
               </p>
             </details>
 
             {/* FAQ 3 */}
             <details className="faq-item">
               <summary className="faq-summary">
-                <h3 className="faq-question">What did you learn from your IBM-PBEL cybersecurity work?</h3>
+                <h3 className="faq-question">What real-world projects have you shipped?</h3>
                 <span className="faq-plus-badge">
                   <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
                     <line x1="9" y1="3" x2="9" y2="15"></line>
@@ -870,7 +910,7 @@ export default function HarshvardhanPortfolio() {
                 </span>
               </summary>
               <p className="faq-answer">
-                A lot of developers treat security as a checklist at the very end. Working with DVWA and Burp Suite taught me that finding SQL injection and XSS vulnerabilities in real environments is often surprisingly simple if input validation and context-aware escaping are missing. That experience fundamentally changed how I write every single backend query and frontend form.
+                At NexusCzar, I designed client portfolio websites deployed on Hostinger &amp; Vercel, developed an Android app shipped on the Google Play Store, independently built an automated Website Checker with email alerts, and tested Sentinel platforms. On the research side, I built AttendEase (biometric face login + router IP verification) and the GenAI Resume Analyzer (Gemini API ATS scoring).
               </p>
             </details>
 
@@ -886,7 +926,7 @@ export default function HarshvardhanPortfolio() {
                 </span>
               </summary>
               <p className="faq-answer">
-                Best way: fill out the form right on this page — it notifies me directly and I respond within 24 to 48 hours. You can also reach out via LinkedIn or GitHub. I read everything.
+                You can reach me directly via email at <a href="mailto:harshvardhan2672@gmail.com" style={{ textDecoration: 'underline', color: 'var(--color-accent)' }}>harshvardhan2672@gmail.com</a>, call me at <strong>+91 73106-66093</strong>, or connect on <a href="https://linkedin.com/in/harshvardhan-singh-negi-628857280" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'underline', color: 'var(--color-blue)' }}>LinkedIn</a> and <a href="https://github.com/Harshvardhan00001" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'underline' }}>GitHub</a>.
               </p>
             </details>
           </div>
@@ -902,10 +942,10 @@ export default function HarshvardhanPortfolio() {
             <h2 className="banner-title">Say Hello</h2>
 
             <p className="banner-desc">
-              Got something in mind, an interesting problem, or an engineering role that needs a hand? The form is right there. I read everything that comes through.
+              Have an opening, a freelance project, or an engineering role that needs a dedicated full-stack &amp; security builder? Drop a line anytime.
             </p>
 
-            <a href="#contact" className="btn-hand btn-hand-primary">
+            <a href="mailto:harshvardhan2672@gmail.com" className="btn-hand btn-hand-primary">
               send a message
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M5 12h14M13 5l7 7-7 7"></path>
@@ -932,17 +972,22 @@ export default function HarshvardhanPortfolio() {
 
             <ul className="footer-nav-list">
               <li>
-                <a href="https://github.com/UxHarshit" target="_blank" rel="noopener noreferrer" className="footer-nav-link">
+                <a href="https://github.com/Harshvardhan00001" target="_blank" rel="noopener noreferrer" className="footer-nav-link">
                   GitHub
                 </a>
               </li>
               <li>
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="footer-nav-link">
+                <a href="https://linkedin.com/in/harshvardhan-singh-negi-628857280" target="_blank" rel="noopener noreferrer" className="footer-nav-link">
                   LinkedIn
                 </a>
               </li>
               <li>
-                <a href="#contact" className="footer-nav-link">
+                <a href="https://leetcode.com/u/Harshvardhan0001" target="_blank" rel="noopener noreferrer" className="footer-nav-link">
+                  LeetCode
+                </a>
+              </li>
+              <li>
+                <a href="mailto:harshvardhan2672@gmail.com" className="footer-nav-link">
                   Email
                 </a>
               </li>

@@ -9,19 +9,23 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Harshvardhan — Software Developer & Security Analyst",
-  description: "Full-stack software developer and cybersecurity analyst building secure web apps, real-time AI tools, and applied security solutions.",
+  title: "Harshvardhan Singh Negi — Full-Stack Developer & Cybersecurity",
+  description: "B.Tech CSE (Cybersecurity) student & Software Developer Intern building full-stack apps in React, Node.js/Express, MongoDB, with hands-on web security testing (SQLi, XSS, Burp Suite). Cisco Certified Ethical Hacker.",
   keywords: [
     "Harshvardhan Singh Negi",
     "Harshvardhan Portfolio",
-    "Software Developer",
-    "Cybersecurity Analyst",
+    "Software Developer Intern",
     "Full-Stack Developer",
+    "Cybersecurity",
     "React",
-    "TypeScript",
     "Node.js",
+    "Express",
+    "MongoDB",
     "AttendEase",
-    "SecureSphere"
+    "GenAI Resume Analyzer",
+    "NexusCzar",
+    "IBM-PBEL",
+    "Cisco Ethical Hacker"
   ],
 };
 
