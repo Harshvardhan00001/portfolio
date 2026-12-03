@@ -4,7 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Harshvardhan Singh Negi | Software Developer & Cybersecurity Portfolio</title>
-  <meta name="description" content="Personal Portfolio of Harshvardhan Singh Negi, B.Tech CSE student at Lloyd Institute of Engineering & Technology. Software Developer Intern at NexusCzar & former Cybersecurity Intern at IBM-PBEL.">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=3">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+  <meta name="description" content="B.Tech CSE (Cybersecurity) student & Software Developer Intern building full-stack web apps in React, Node.js/Express and MongoDB, backed by web security testing (SQLi, XSS, Burp Suite) and Cisco Ethical Hacker certification.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@600;700;800;900&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -533,7 +536,7 @@
 
     .skills-category-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 20px;
       margin-top: 24px;
     }
@@ -541,28 +544,47 @@
     .skill-category-box {
       background-color: var(--dp-color-ground);
       border: var(--dp-border-outline-width) solid var(--dp-color-outline);
-      border-radius: 16px;
-      box-shadow: 3px 3px 0px var(--dp-color-outline);
-      padding: 20px;
-    }
-
-    .skill-badge-list {
+      border-radius: 18px;
+      box-shadow: 4px 4px 0px var(--dp-color-outline);
+      padding: 22px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      margin-top: 12px;
+      gap: 14px;
     }
 
-    .skill-badge-item {
+    .skill-cat-header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 6px 10px;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 2px dashed var(--dp-color-rule-muted);
+    }
+
+    .skill-cat-header h4 {
+      font-size: 17px;
+      font-weight: 800;
+      margin: 0;
+    }
+
+    .skill-chip-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 12px;
       background-color: #ffffff;
       border: 2px solid var(--dp-color-outline);
-      border-radius: 8px;
+      border-radius: 10px;
+      box-shadow: 2px 2px 0px var(--dp-color-outline);
       font-size: 13px;
-      font-weight: 600;
+      font-weight: 700;
+      color: var(--dp-color-ink);
+      line-height: 1.2;
     }
 
     .timeline-strip-container {
@@ -739,6 +761,12 @@
       margin-bottom: 48px;
     }
 
+    .inset-slate-footer h4 {
+      color: var(--dp-color-accent-fresh);
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
     .footer-links-list {
       list-style: none;
       display: flex;
@@ -762,9 +790,19 @@
     }
 
     @media (max-width: 760px) {
+      .site-nav { padding: 12px 16px; }
+      .site-nav-inner { flex-wrap: wrap; gap: 10px; }
+      .brand-badge { padding: 6px 12px; }
+      .brand-title { font-size: 14px; }
+      .site-nav-inner .btn-sm { padding: 7px 12px; font-size: 13px; }
+      .book-panel { padding: 40px 20px; }
+      .book-tab { left: 20px; font-size: 11px; padding: 6px 14px; }
+      .benefits-mint-panel { padding: 32px 20px; }
+      .closing-mint-cover { padding: 48px 20px 0; }
+      .inset-slate-footer { margin: 0 -20px; padding: 40px 20px 32px; }
       .hero-grid { grid-template-columns: 1fr; }
       .nav-links { display: none; }
-      .fact-strip-layered { grid-template-columns: repeat(2, 1fr); }
+      .fact-strip-layered { grid-template-columns: repeat(2, 1fr); padding: 24px 20px; }
       .fact-item:not(:last-child)::after { display: none; }
       .projects-grid { grid-template-columns: 1fr; }
       .skills-category-grid { grid-template-columns: 1fr; }
@@ -805,11 +843,11 @@
         <div>
           <div class="hero-status-pill">
             <span class="hero-status-indicator"></span>
-            <span>B.Tech CSE (2023–2027) · Lloyd Institute of Engineering &amp; Technology</span>
+            <span>B.Tech CSE (Cybersecurity) · Lloyd Institute of Engineering &amp; Technology (2023–2027)</span>
           </div>
           <h1 class="hero-heading">Full-Stack Developer &amp; Cybersecurity Specialist.</h1>
           <p class="hero-paragraph">
-            Hi, I'm <strong>Harshvardhan Singh Negi</strong>! Software Developer Intern at <strong>NexusCzar Private Limited</strong> and former Cybersecurity Intern at <strong>IBM-PBEL</strong>. I build scalable full-stack applications with React, TypeScript, and Node.js, integrate real-time biometrics with Socket.io &amp; Gemini AI, and secure systems against critical web vulnerabilities.
+            Hi, I'm <strong>Harshvardhan Singh Negi</strong>! B.Tech CSE (Cybersecurity) student and Software Developer Intern who builds full-stack web apps in <strong>React</strong>, <strong>Node.js/Express</strong>, and <strong>MongoDB</strong>, backed by hands-on web security testing (SQL injection, XSS, Burp Suite). Taken client sites to production on <strong>Hostinger</strong> &amp; <strong>Vercel</strong>, deployed an Android app on <strong>Google Play</strong>, and hold the <strong>Cisco Ethical Hacker</strong> certification.
           </p>
           <div class="hero-actions">
             <a href="#projects" class="btn btn-primary">Explore Featured Projects ↓</a>
@@ -817,10 +855,10 @@
             <a href="mailto:harshvardhan2672@gmail.com" class="btn btn-outline">harshvardhan2672@gmail.com</a>
           </div>
           <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-            <a href="https://github.com" target="_blank" class="geo-tag geo-tag-violet">GitHub ↗</a>
-            <a href="https://linkedin.com" target="_blank" class="geo-tag geo-tag-mint">LinkedIn ↗</a>
-            <a href="https://leetcode.com" target="_blank" class="geo-tag geo-tag-amber">LeetCode ↗</a>
-            <span class="geo-tag geo-tag-pink">📞 73106-66093</span>
+            <a href="https://github.com/Harshvardhan00001" target="_blank" rel="noopener noreferrer" class="geo-tag geo-tag-violet">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/harshvardhan-singh-negi-628857280" target="_blank" rel="noopener noreferrer" class="geo-tag geo-tag-mint">LinkedIn ↗</a>
+            <a href="https://leetcode.com/u/Harshvardhan0001" target="_blank" rel="noopener noreferrer" class="geo-tag geo-tag-amber">LeetCode ↗</a>
+            <span class="geo-tag geo-tag-pink">Cisco Ethical Hacker</span>
           </div>
         </div>
 
@@ -828,17 +866,17 @@
           <div class="shape-arch-main">
             <div style="font-size: 38px; margin-bottom: 6px;">🛡️</div>
             <div style="font-family: var(--dp-typography-display); font-size: 17px; font-weight: 800;">Software Developer Intern</div>
-            <div style="font-size: 13px; opacity: 0.9;">NexusCzar Private Limited (Sentinel Web Platform)</div>
-            <div style="margin-top: 12px;"><span class="geo-tag geo-tag-mint" style="font-size: 11px;">Aug 2026 – Present · Greater Noida, U.P</span></div>
+            <div style="font-size: 13px; opacity: 0.9;">NexusCzar Private Limited (Full-Stack &amp; Sentinel)</div>
+            <div style="margin-top: 12px;"><span class="geo-tag geo-tag-mint" style="font-size: 11px;">Aug 2026 – Nov 2026 · Greater Noida, U.P</span></div>
           </div>
           <div class="shape-row-bottom">
             <div class="shape-card-amber">
               <span class="shape-card-metric">2x</span>
-              <span class="shape-card-desc">Industry Internships (SDE + Cybersecurity)</span>
+              <span class="shape-card-desc">Internships (NexusCzar SDE + IBM-PBEL Security)</span>
             </div>
             <div class="shape-card-pink">
-              <span class="shape-card-metric">Core</span>
-              <span class="shape-card-desc">React · TypeScript · Node · Burp Suite</span>
+              <span class="shape-card-metric">3x</span>
+              <span class="shape-card-desc">Certs: Cisco Ethical Hacker &amp; IBM Security</span>
             </div>
           </div>
         </div>
@@ -851,22 +889,22 @@
         <div class="fact-item">
           <span class="fact-number">2</span>
           <span class="fact-label">Industry Internships</span>
-          <span class="fact-subtext">Software Developer @ NexusCzar & Cybersecurity Intern @ IBM-PBEL.</span>
+          <span class="fact-subtext">Software Developer @ NexusCzar &amp; Cybersecurity Intern @ IBM-PBEL.</span>
         </div>
         <div class="fact-item">
-          <span class="fact-number">2+</span>
-          <span class="fact-label">Flagship Deployments</span>
-          <span class="fact-subtext">AttendEase (Biometric Geofencing) & GenAI Resume Analyzer.</span>
+          <span class="fact-number">Prod</span>
+          <span class="fact-label">Live Deployments</span>
+          <span class="fact-subtext">Client sites on Hostinger &amp; Vercel plus Android app on Google Play Store.</span>
         </div>
         <div class="fact-item">
           <span class="fact-number">100%</span>
-          <span class="fact-label">Anti-Proxy Protection</span>
-          <span class="fact-subtext">Face biometric auth with Face-api.js & router IP-matching geofence.</span>
+          <span class="fact-label">Anti-Proxy Auth</span>
+          <span class="fact-subtext">AttendEase Face-api.js biometrics, Wi-Fi IP matching &amp; domain guards.</span>
         </div>
         <div class="fact-item">
-          <span class="fact-number">AppSec</span>
-          <span class="fact-label">Security & Pentesting</span>
-          <span class="fact-subtext">Burp Suite, DVWA, SQLi & XSS vulnerability assessment & HTTP/HTTPS testing.</span>
+          <span class="fact-number">Cisco</span>
+          <span class="fact-label">Ethical Hacker</span>
+          <span class="fact-subtext">Certified Ethical Hacker; DVWA, SQLi/XSS &amp; Burp Suite testing.</span>
         </div>
       </div>
     </section>
@@ -889,7 +927,7 @@
                 <div class="visual-silhouette-arch">
                   <span style="font-size: 34px;">📸</span>
                   <span style="font-weight: 800;">AttendEase</span>
-                  <span class="geo-tag geo-tag-mint" style="font-size: 11px;">Live & Open Source · June 2026</span>
+                  <span class="geo-tag geo-tag-mint" style="font-size: 11px;">Live &amp; GitHub · June 2026</span>
                 </div>
               </div>
               <div class="project-body">
@@ -900,12 +938,12 @@
                 </div>
                 <h3>AttendEase Platform</h3>
                 <p class="project-desc">
-                  Real-time classroom attendance platform engineered to eliminate proxy attendance:
+                  Real-time classroom attendance platform engineered to prevent proxy attendance:
                 </p>
                 <ul style="padding-left:16px; font-size:13px; color:#3b4559; line-height:1.55; margin-bottom:14px;">
-                  <li><strong>Anti-Proxy:</strong> Face biometric auth via Face-api.js & manual teacher approvals.</li>
-                  <li><strong>Geofencing:</strong> Router IP matching restricts check-ins strictly to classroom Wi-Fi.</li>
-                  <li><strong>Real-Time Sync:</strong> Instant bi-directional Socket.io sync to open/close attendance.</li>
+                  <li><strong>Biometric Auth:</strong> Face-biometric login with Face-api.js plus manual teacher-approval workflow.</li>
+                  <li><strong>Wi-Fi Geofencing:</strong> Router IP matching restricts check-ins to the classroom Wi-Fi network.</li>
+                  <li><strong>Live Sync &amp; Domain Guard:</strong> Socket.io dashboard sync auto-marks absentees; official college email domain validation blocks spoofed accounts.</li>
                 </ul>
                 <div class="project-tech-tags">
                   <span class="tech-tag-chip">TypeScript</span>
@@ -915,8 +953,8 @@
                   <span class="tech-tag-chip">Socket.io</span>
                 </div>
                 <div style="display:flex; gap:8px;">
-                  <a href="https://github.com" target="_blank" class="btn btn-primary btn-sm">GitHub ↗</a>
-                  <a href="#contact" class="btn btn-outline btn-sm">Live Demo</a>
+                  <a href="https://github.com/Harshvardhan00001" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">GitHub ↗</a>
+                  <a href="#contact" class="btn btn-outline btn-sm">Details</a>
                 </div>
               </div>
             </article>
@@ -938,12 +976,12 @@
                 </div>
                 <h3>GenAI Resume Analyzer</h3>
                 <p class="project-desc">
-                  Intelligent ATS match scoring and semantic resume optimization engine:
+                  Intelligent ATS compatibility scoring and semantic resume optimization engine:
                 </p>
                 <ul style="padding-left:16px; font-size:13px; color:#3b4559; line-height:1.55; margin-bottom:14px;">
-                  <li><strong>AI Match Scoring:</strong> Google Gemini API semantic comparison against job descriptions.</li>
-                  <li><strong>Dual Portal Auth:</strong> Secure JWT with HTTP-only cookies for Users and Corporate Partners.</li>
-                  <li><strong>SWOT Feedback:</strong> Generates actionable resume optimization suggestions and skill gaps.</li>
+                  <li><strong>Gemini API Scoring:</strong> Semantic resume-to-JD comparison generating real-time ATS scores and missing keywords.</li>
+                  <li><strong>Isolated Auth:</strong> Separate login/registration flows for job seekers and corporate partners with JWT &amp; HTTP-only cookies.</li>
+                  <li><strong>SWOT Module:</strong> Pinpoints missing skills and generates actionable optimization suggestions.</li>
                 </ul>
                 <div class="project-tech-tags">
                   <span class="tech-tag-chip">React.js</span>
@@ -953,41 +991,42 @@
                   <span class="tech-tag-chip">Gemini API</span>
                 </div>
                 <div style="display:flex; gap:8px;">
-                  <a href="https://github.com" target="_blank" class="btn btn-warm btn-sm">GitHub ↗</a>
-                  <a href="#contact" class="btn btn-outline btn-sm">View Demo</a>
+                  <a href="https://github.com/Harshvardhan00001" target="_blank" rel="noopener noreferrer" class="btn btn-warm btn-sm">GitHub ↗</a>
+                  <a href="#contact" class="btn btn-outline btn-sm">Details</a>
                 </div>
               </div>
             </article>
 
-            <!-- Sentinel Web Platform -->
+            <!-- NexusCzar Production Suite -->
             <article class="project-card">
               <div class="project-visual" style="background-color: #fffbf0;">
                 <div class="visual-silhouette-badge">
                   <span style="font-size: 34px;">🏢</span>
-                  <span style="font-weight: 800;">Sentinel Web</span>
-                  <span class="geo-tag geo-tag-amber" style="font-size: 11px;">NexusCzar · Production</span>
+                  <span style="font-weight: 800;">NexusCzar Suite</span>
+                  <span class="geo-tag geo-tag-amber" style="font-size: 11px;">Aug – Nov 2026 · Prod</span>
                 </div>
               </div>
               <div class="project-body">
                 <div style="display:flex; gap:6px; margin-bottom:8px; flex-wrap:wrap;">
-                  <span class="geo-tag geo-tag-amber">React</span>
-                  <span class="geo-tag geo-tag-mint">TypeScript</span>
-                  <span class="geo-tag geo-tag-violet">Node.js</span>
+                  <span class="geo-tag geo-tag-amber">Website Checker</span>
+                  <span class="geo-tag geo-tag-mint">Brand-Wyse AI</span>
+                  <span class="geo-tag geo-tag-violet">Google Play</span>
                 </div>
-                <h3>Sentinel Platform QA</h3>
+                <h3>Website Checker, Brand-Wyse &amp; Sentinel</h3>
                 <p class="project-desc">
-                  Production full-stack engineering and quality testing for enterprise client software:
+                  Production web, mobile, and QA deliverables engineered at NexusCzar Private Limited:
                 </p>
                 <ul style="padding-left:16px; font-size:13px; color:#3b4559; line-height:1.55; margin-bottom:14px;">
-                  <li><strong>Feature Delivery:</strong> Developed full-stack features using React, TypeScript, and Node.js.</li>
-                  <li><strong>Functional Testing:</strong> Executed platform testing, catching critical defects pre-launch.</li>
-                  <li><strong>Performance:</strong> Resolved UI bugs and optimized backend REST API response times.</li>
+                  <li><strong>Website Checker:</strong> Independently built uptime monitor with automated email alerts on downtime.</li>
+                  <li><strong>Brand-Wyse &amp; Portfolios:</strong> AI social content automation platform plus client sites hosted on Hostinger &amp; Vercel.</li>
+                  <li><strong>Mobile &amp; Sentinel QA:</strong> Shipped an Android app to Google Play Store and tested Sentinel for reliability.</li>
                 </ul>
                 <div class="project-tech-tags">
                   <span class="tech-tag-chip">React</span>
-                  <span class="tech-tag-chip">TypeScript</span>
                   <span class="tech-tag-chip">Node.js</span>
-                  <span class="tech-tag-chip">REST APIs</span>
+                  <span class="tech-tag-chip">Hostinger</span>
+                  <span class="tech-tag-chip">Vercel</span>
+                  <span class="tech-tag-chip">Android</span>
                 </div>
                 <div style="display:flex; gap:8px;">
                   <a href="#experience" class="btn btn-primary btn-sm">Internship Details ↓</a>
@@ -1002,46 +1041,89 @@
             <h3 style="font-size: 28px; margin-top: 8px;">Technical Skills &amp; Stack</h3>
             <div class="skills-category-grid">
               <div class="skill-category-box">
-                <h4>💻 Languages</h4>
-                <div class="skill-badge-list">
-                  <div class="skill-badge-item"><span>TypeScript</span><span class="geo-tag geo-tag-violet">NexusCzar</span></div>
-                  <div class="skill-badge-item"><span>JavaScript (ES6+)</span><span class="geo-tag geo-tag-mint">Advanced</span></div>
-                  <div class="skill-badge-item"><span>CPP (C++)</span><span class="geo-tag geo-tag-amber">DSA Core</span></div>
-                  <div class="skill-badge-item"><span>Python</span><span class="geo-tag geo-tag-pink">AI/Scripts</span></div>
-                  <div class="skill-badge-item"><span>SQL</span><span class="geo-tag geo-tag-violet">Relational</span></div>
+                <div class="skill-cat-header">
+                  <h4>💻 Languages</h4>
+                  <span class="geo-tag geo-tag-amber" style="font-size: 11px; padding: 3px 10px;">5 Core</span>
+                </div>
+                <div class="skill-chip-wrap">
+                  <span class="skill-chip">C++</span>
+                  <span class="skill-chip">Python</span>
+                  <span class="skill-chip">JavaScript</span>
+                  <span class="skill-chip">TypeScript</span>
+                  <span class="skill-chip">SQL</span>
                 </div>
               </div>
 
               <div class="skill-category-box">
-                <h4>🌐 Web Engineering</h4>
-                <div class="skill-badge-list">
-                  <div class="skill-badge-item"><span>React</span><span class="geo-tag geo-tag-violet">Production</span></div>
-                  <div class="skill-badge-item"><span>Node.js</span><span class="geo-tag geo-tag-mint">Full-Stack</span></div>
-                  <div class="skill-badge-item"><span>Express.js</span><span class="geo-tag geo-tag-amber">REST APIs</span></div>
-                  <div class="skill-badge-item"><span>Tailwind CSS</span><span class="geo-tag geo-tag-pink">UI Design</span></div>
-                  <div class="skill-badge-item"><span>Socket.io</span><span class="geo-tag geo-tag-violet">Real-Time</span></div>
+                <div class="skill-cat-header">
+                  <h4>🎨 Frontend &amp; Real-Time</h4>
+                  <span class="geo-tag geo-tag-violet" style="font-size: 11px; padding: 3px 10px;">UI</span>
+                </div>
+                <div class="skill-chip-wrap">
+                  <span class="skill-chip">React</span>
+                  <span class="skill-chip">Tailwind CSS</span>
+                  <span class="skill-chip">Socket.io</span>
+                  <span class="skill-chip">Face-api.js</span>
                 </div>
               </div>
 
               <div class="skill-category-box">
-                <h4>☁️ Cloud &amp; Databases</h4>
-                <div class="skill-badge-list">
-                  <div class="skill-badge-item"><span>PostgreSQL & MySQL</span><span class="geo-tag geo-tag-mint">Databases</span></div>
-                  <div class="skill-badge-item"><span>MongoDB</span><span class="geo-tag geo-tag-violet">NoSQL</span></div>
-                  <div class="skill-badge-item"><span>Redis</span><span class="geo-tag geo-tag-amber">Caching</span></div>
-                  <div class="skill-badge-item"><span>Docker & K8s</span><span class="geo-tag geo-tag-pink">DevOps</span></div>
-                  <div class="skill-badge-item"><span>Git, Linux & AWS</span><span class="geo-tag geo-tag-mint">Cloud</span></div>
+                <div class="skill-cat-header">
+                  <h4>⚙️ Backend &amp; APIs</h4>
+                  <span class="geo-tag geo-tag-mint" style="font-size: 11px; padding: 3px 10px;">Server</span>
+                </div>
+                <div class="skill-chip-wrap">
+                  <span class="skill-chip">Node.js</span>
+                  <span class="skill-chip">Express.js</span>
+                  <span class="skill-chip">REST APIs</span>
+                  <span class="skill-chip">Microservices</span>
+                  <span class="skill-chip">JWT Auth</span>
                 </div>
               </div>
 
               <div class="skill-category-box">
-                <h4>🛡️ Security &amp; Concepts</h4>
-                <div class="skill-badge-list">
-                  <div class="skill-badge-item"><span>Burp Suite</span><span class="geo-tag geo-tag-mint">IBM-PBEL</span></div>
-                  <div class="skill-badge-item"><span>SQLi & XSS Labs</span><span class="geo-tag geo-tag-violet">DVWA</span></div>
-                  <div class="skill-badge-item"><span>Wireshark & SIEM</span><span class="geo-tag geo-tag-amber">AppSec</span></div>
-                  <div class="skill-badge-item"><span>System Design</span><span class="geo-tag geo-tag-pink">Architecture</span></div>
-                  <div class="skill-badge-item"><span>Computer Networks</span><span class="geo-tag geo-tag-mint">Protocols</span></div>
+                <div class="skill-cat-header">
+                  <h4>🗄️ Databases &amp; Caching</h4>
+                  <span class="geo-tag geo-tag-pink" style="font-size: 11px; padding: 3px 10px;">Data</span>
+                </div>
+                <div class="skill-chip-wrap">
+                  <span class="skill-chip">PostgreSQL</span>
+                  <span class="skill-chip">MySQL</span>
+                  <span class="skill-chip">MongoDB</span>
+                  <span class="skill-chip">Redis</span>
+                </div>
+              </div>
+
+              <div class="skill-category-box">
+                <div class="skill-cat-header">
+                  <h4>☁️ Cloud &amp; DevOps</h4>
+                  <span class="geo-tag geo-tag-amber" style="font-size: 11px; padding: 3px 10px;">Infra</span>
+                </div>
+                <div class="skill-chip-wrap">
+                  <span class="skill-chip">AWS</span>
+                  <span class="skill-chip">Docker</span>
+                  <span class="skill-chip">Kubernetes</span>
+                  <span class="skill-chip">Linux</span>
+                  <span class="skill-chip">Git</span>
+                  <span class="skill-chip">Vercel</span>
+                  <span class="skill-chip">Hostinger</span>
+                </div>
+              </div>
+
+              <div class="skill-category-box">
+                <div class="skill-cat-header">
+                  <h4>🛡️ Cybersecurity &amp; Core</h4>
+                  <span class="geo-tag geo-tag-mint" style="font-size: 11px; padding: 3px 10px;">AppSec</span>
+                </div>
+                <div class="skill-chip-wrap">
+                  <span class="skill-chip">Burp Suite</span>
+                  <span class="skill-chip">Wireshark</span>
+                  <span class="skill-chip">SIEM Tools</span>
+                  <span class="skill-chip">DVWA</span>
+                  <span class="skill-chip">Threat Analysis</span>
+                  <span class="skill-chip">Vulnerability ID</span>
+                  <span class="skill-chip">System Design</span>
+                  <span class="skill-chip">Computer Networks</span>
                 </div>
               </div>
             </div>
@@ -1062,9 +1144,9 @@
         <div class="timeline-step">
           <div class="step-number-shape step-shape-circle">01</div>
           <div class="step-content-card">
-            <span class="step-year-badge">2023 - 2024 · B.TECH CSE</span>
+            <span class="step-year-badge">2023 – 2027 · B.TECH CSE</span>
             <h3>Engineering Foundation</h3>
-            <p class="step-description">Enrolled in B.Tech CSE at Lloyd Institute of Engineering & Technology, Greater Noida. Built strong command over C++, Python, DSA, and Networks.</p>
+            <p class="step-description">Pursuing B.Tech in Computer Science &amp; Engineering (Cybersecurity) at Lloyd Institute of Engineering &amp; Technology, Greater Noida, U.P.</p>
           </div>
         </div>
 
@@ -1073,25 +1155,25 @@
           <div class="step-content-card">
             <span class="step-year-badge">AUG – OCT 2025 · VIRTUAL</span>
             <h3>IBM-PBEL Cybersecurity</h3>
-            <p class="step-description">Conducted security testing on DVWA. Performed hands-on exploitation of SQLi & XSS vulnerabilities; analyzed traffic using Burp Suite.</p>
+            <p class="step-description">Tested web apps in DVWA, exploited &amp; mitigated SQLi/XSS, inspected HTTP/HTTPS traffic in Burp Suite, and earned IBM &amp; Cisco Security certs.</p>
           </div>
         </div>
 
         <div class="timeline-step">
           <div class="step-number-shape step-shape-arch">03</div>
           <div class="step-content-card">
-            <span class="step-year-badge">MAR – JUN 2026 · PROJECTS</span>
-            <h3>AttendEase &amp; GenAI</h3>
-            <p class="step-description">Shipped GenAI Resume Analyzer using Gemini API. Engineered AttendEase with biometric Face-api.js, router IP geofencing, and Socket.io.</p>
+            <span class="step-year-badge">MAR – JUN 2026 · BUILD</span>
+            <h3>GenAI, Cisco EH &amp; AttendEase</h3>
+            <p class="step-description">Built GenAI Resume Analyzer (Mar), earned Cisco Ethical Hacker certification (Apr), and shipped AttendEase with Face-api.js &amp; Socket.io (Jun).</p>
           </div>
         </div>
 
         <div class="timeline-step">
           <div class="step-number-shape step-shape-block">04</div>
           <div class="step-content-card">
-            <span class="step-year-badge">AUG 2026 – PRESENT</span>
+            <span class="step-year-badge">AUG – NOV 2026 · INTERN</span>
             <h3>NexusCzar Software Intern</h3>
-            <p class="step-description">Shipping full-stack React, TypeScript, and Node.js features. Executing platform testing on Sentinel and optimizing backend API performance.</p>
+            <p class="step-description">Built client portfolios, Website Checker, Brand-Wyse AI, deployed on Hostinger &amp; Vercel, shipped an Android app on Google Play, and tested Sentinel.</p>
           </div>
         </div>
       </div>
@@ -1108,38 +1190,79 @@
         <div class="speech-panel">
           <div>
             <div style="display: flex; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
-              <span class="geo-tag geo-tag-violet">Aug 2026 – Present</span>
-              <span class="geo-tag geo-tag-mint">Greater Noida, U.P</span>
+              <span class="geo-tag geo-tag-violet">August 2026 – November 2026</span>
+              <span class="geo-tag geo-tag-mint">Greater Noida, U.P.</span>
             </div>
             <h3 style="font-size: 22px; margin-bottom: 4px;">Software Developer Intern</h3>
             <h4 style="color: var(--dp-color-accent); margin-bottom: 14px;">NexusCzar Private Limited</h4>
             <ul style="padding-left: 18px; font-size: 14px; color: #3b4559; line-height: 1.6;">
-              <li>Developed and shipped full-stack features across multiple web applications using React, TypeScript, and Node.js.</li>
-              <li>Executed functional testing on the Sentinel web platform, identifying critical bugs and improving system reliability.</li>
-              <li>Troubleshot application defects, resolved UI issues, and optimized backend API performance.</li>
+              <li>Designed and developed personalized, responsive portfolio websites for clients with a focus on professional presentation and user experience.</li>
+              <li>Independently built a Website Checker app that periodically monitors site availability and emails alerts when a site becomes unresponsive.</li>
+              <li>Developing Brand-Wyse, an AI-powered platform that automates social media content creation and post publishing.</li>
+              <li>Hosted and deployed websites on Hostinger and Vercel, taking projects from development to live production.</li>
+              <li>Developed an Android app and deployed it on the Google Play Store.</li>
+              <li>Conducted functional testing of the Sentinel platform to identify bugs and improve reliability and performance.</li>
             </ul>
           </div>
-          <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px;">
-            <span class="geo-tag geo-tag-violet">Sentinel Web Platform</span>
+          <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+            <span class="geo-tag geo-tag-violet">Hostinger &amp; Vercel</span>
+            <span class="geo-tag geo-tag-amber">Google Play Store</span>
           </div>
         </div>
 
         <div class="speech-panel">
           <div>
             <div style="display: flex; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
-              <span class="geo-tag geo-tag-amber">Aug 2025 – Oct 2025</span>
-              <span class="geo-tag geo-tag-pink">Virtual Internship</span>
+              <span class="geo-tag geo-tag-amber">August 2025 – October 2025</span>
+              <span class="geo-tag geo-tag-pink">Virtual</span>
             </div>
             <h3 style="font-size: 22px; margin-bottom: 4px;">Cybersecurity Intern</h3>
             <h4 style="color: var(--dp-color-accent); margin-bottom: 14px;">IBM-PBEL</h4>
             <ul style="padding-left: 18px; font-size: 14px; color: #3b4559; line-height: 1.6;">
-              <li>Conducted web application security testing in a controlled lab environment using DVWA, identifying common vulnerabilities.</li>
-              <li>Performed hands-on exploitation and assessment of SQLi and XSS vulnerabilities, analyzing mitigation techniques.</li>
-              <li>Utilized Burp Suite to intercept, inspect, and manipulate HTTP/HTTPS traffic for vulnerability discovery and validation.</li>
+              <li>Conducted web application security testing in a controlled DVWA lab, identifying and analyzing common vulnerabilities.</li>
+              <li>Performed hands-on exploitation and assessment of SQL Injection (SQLi) and Cross-Site Scripting (XSS), covering attack methods and mitigations.</li>
+              <li>Used Burp Suite to intercept, inspect, and manipulate HTTP/HTTPS traffic for vulnerability discovery and validation.</li>
             </ul>
           </div>
-          <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px;">
+          <div style="margin-top: 20px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
             <span class="geo-tag geo-tag-mint">Burp Suite &amp; DVWA</span>
+            <span class="geo-tag geo-tag-pink">SQLi &amp; XSS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Cybersecurity Section -->
+    <section id="security" class="section-wrap" style="padding-top: 0;">
+      <div class="benefits-mint-panel">
+        <div style="text-align: center; max-width: 640px; margin: 0 auto;">
+          <span class="geo-tag geo-tag-violet">Verified Credentials &amp; AppSec</span>
+          <h2 style="font-size: 36px; margin-top: 10px;">Certifications &amp; Security Practice</h2>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <span class="geo-tag geo-tag-amber" style="margin-bottom: 12px;">April 2026</span>
+            <h3 style="font-size: 20px; margin-bottom: 6px;">Ethical Hacker</h3>
+            <p style="font-size: 14px; color: #3b4559;">Cisco Networking Academy — Offensive security, threat analysis, and ethical penetration testing methodologies.</p>
+          </div>
+
+          <div class="benefit-card">
+            <span class="geo-tag geo-tag-mint" style="margin-bottom: 12px;">September 2025</span>
+            <h3 style="font-size: 20px; margin-bottom: 6px;">Cybersecurity Essentials</h3>
+            <p style="font-size: 14px; color: #3b4559;">Cisco Networking Academy — Core network defense, threat intelligence, and security operations fundamentals.</p>
+          </div>
+
+          <div class="benefit-card">
+            <span class="geo-tag geo-tag-pink" style="margin-bottom: 12px;">September 2025</span>
+            <h3 style="font-size: 20px; margin-bottom: 6px;">Cyber Security Virtual Internship</h3>
+            <p style="font-size: 14px; color: #3b4559;">IBM — Applied web vulnerability assessment, DVWA lab exploitation, and remediation reporting.</p>
+          </div>
+
+          <div class="benefit-card">
+            <span class="geo-tag geo-tag-violet" style="margin-bottom: 12px;">Tools &amp; Labs</span>
+            <h3 style="font-size: 20px; margin-bottom: 6px;">AppSec Toolkit</h3>
+            <p style="font-size: 14px; color: #3b4559;">Burp Suite, Wireshark, SIEM Tools, DVWA, SQLi &amp; XSS assessment, and HTTP/HTTPS traffic inspection.</p>
           </div>
         </div>
       </div>
@@ -1151,16 +1274,15 @@
         <span class="geo-tag geo-tag-violet">Available for Full-Stack &amp; Security Roles</span>
         <h2 style="font-size: 44px; margin: 16px 0;">Let's build and secure scalable systems together.</h2>
         <p style="font-size: 18px; margin-bottom: 24px;">
-          Currently working as Software Developer Intern at NexusCzar while pursuing B.Tech CSE at Lloyd Institute of Engineering & Technology (2023–2027).
+          B.Tech CSE (Cybersecurity) student at Lloyd Institute of Engineering &amp; Technology (2023–2027) and Software Developer Intern at NexusCzar Private Limited.
         </p>
         <div style="display: inline-flex; gap: 16px; background: rgba(255,255,255,0.7); padding: 10px 20px; border-radius: 14px; border: 2px solid var(--dp-color-outline); margin-bottom: 24px; flex-wrap: wrap; justify-content: center;">
           <span style="font-weight: 700;">📧 harshvardhan2672@gmail.com</span>
-          <span style="font-weight: 700;">📞 +91 73106-66093</span>
-          <span style="font-weight: 700;">📍 Greater Noida, U.P</span>
+          <span style="font-weight: 700;">📍 Greater Noida, U.P.</span>
         </div>
         <div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
           <a href="mailto:harshvardhan2672@gmail.com" class="btn btn-primary">✉️ Send an Email</a>
-          <a href="tel:7310666093" class="btn btn-warm">📞 Call +91 73106-66093</a>
+          <a href="https://www.linkedin.com/in/harshvardhan-singh-negi-628857280" target="_blank" rel="noopener noreferrer" class="btn btn-warm">LinkedIn ↗</a>
         </div>
       </div>
 
@@ -1172,27 +1294,26 @@
               <span style="font-family: var(--dp-typography-display); font-size: 18px; font-weight: 800;">HARSHVARDHAN SINGH NEGI</span>
             </div>
             <p>
-              Bachelor of Technology in Computer Science and Engineering (2023 - 2027)<br />
+              Bachelor of Technology in Computer Science and Engineering (Cybersecurity), 2023 – 2027<br />
               <strong>Lloyd Institute of Engineering &amp; Technology</strong>, Greater Noida, U.P.
             </p>
           </div>
           <div>
             <h4>Index</h4>
             <ul class="footer-links-list">
-              <li><a href="#projects">AttendEase Platform</a></li>
-              <li><a href="#projects">GenAI Resume Analyzer</a></li>
+              <li><a href="#projects">AttendEase &amp; GenAI Analyzer</a></li>
               <li><a href="#experience">NexusCzar &amp; IBM-PBEL</a></li>
               <li><a href="#skills">Technical Skills</a></li>
+              <li><a href="#security">Certifications</a></li>
             </ul>
           </div>
           <div>
             <h4>Connect</h4>
             <ul class="footer-links-list">
               <li><a href="mailto:harshvardhan2672@gmail.com">harshvardhan2672@gmail.com</a></li>
-              <li><a href="tel:7310666093">+91 73106-66093</a></li>
-              <li><a href="https://linkedin.com" target="_blank">LinkedIn Profile ↗</a></li>
-              <li><a href="https://github.com" target="_blank">GitHub Profile ↗</a></li>
-              <li><a href="https://leetcode.com" target="_blank">LeetCode Profile ↗</a></li>
+              <li><a href="https://www.linkedin.com/in/harshvardhan-singh-negi-628857280" target="_blank" rel="noopener noreferrer">LinkedIn Profile ↗</a></li>
+              <li><a href="https://github.com/Harshvardhan00001" target="_blank" rel="noopener noreferrer">GitHub (@Harshvardhan00001) ↗</a></li>
+              <li><a href="https://leetcode.com/u/Harshvardhan0001" target="_blank" rel="noopener noreferrer">LeetCode (@Harshvardhan0001) ↗</a></li>
             </ul>
           </div>
         </div>
